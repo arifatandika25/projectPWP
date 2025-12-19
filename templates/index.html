@@ -1,0 +1,126 @@
+{% extends 'layout.html' %}
+
+{% block head %}
+<title>Aplikasi</title>
+{% endblock%}
+
+{% block body %}
+<header id="navbar" class="fixed top-0 left-0 w-full z-50  py-5  bg-white transition-all">
+    <div class="max-w-7xl mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+            <a href="#home" class="font-bold text-primary text-3xl">
+                KeyVault
+            </a>
+            <nav class="flex lg:block ">
+                <ul class="flex space-x-8">
+                    <li><a href="#gamesL">Menu Utama</a></li>
+                    <li><a href="#about">Tentang </a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                </ul>
+            </nav>
+            <div class="flex">
+                <li class="bg-transparent p-2 mx-2  rounded-3xl px-4 hover:border-red-800 text-blue-800 font-semibold"
+                    style="list-style: none;"><a href="#skills">Login</a>
+                </li>
+                <li class="bg-transparent p-2  rounded-3xl px-4 border-blue-800 border-1 hover:border-black hover:text-black text-blue-800 font-semibold"
+                    style="list-style: none;"><a href="#skills">Register</a>
+                </li>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="pt-40 ">
+    <div class="max-w-7xl pt-10 mx-auto flex gap-2  rounded-lg">
+        <div class="flex-[7] flex-wrap container p-20 text-start">
+
+            <h1 class="mb-4 text-4xl font-bold tracking-tight text-heading md:text-5xl lg:text-6xl">KeyVault Store</h1>
+            <div class="bg-black h-0.5"></div>
+            <p class="mb-6 text-lg font-normal text-body  lg:text-xl">Aman cepat gesit dan yang pastinya terjamin aman,
+                itu semua ada disini! Buruan jangan lupa daftar dan login ya!
+            </p>
+            <a href="#"
+                class="inline-flex items-center shadow-md bg-blue-800 rounded-full text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 hover:scale-110 ease-out transition focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-base px-5 py-3 focus:outline-none cursor-pointer">Get
+                Started</a>
+
+        </div>
+        <div class="container flex-[3] p-10 ">
+            <div id="animation-carousel " class="relative w-full" data-carousel="slide" data-carousel-interval="4000">
+                <!-- Carousel wrapper -->
+                <div class="relative h-56 overflow-hidden  md:h-96 rounded-full">
+                    <!-- Item 1 -->
+                    <div class="hidden duration-200  ease-linear" data-carousel-item>
+                        <img src="{{ url_for('static', filename='img/Minecraft.jpg') }}"
+                            class="w-full h-full object-cover" alt="...">
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="hidden duration-200 ease-linear" data-carousel-item>
+                        <img src="{{ url_for('static', filename='img/dfv.png') }}"
+                            class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="hidden duration-200 ease-linear" data-carousel-item="active">
+                        <img src="{{ url_for('static', filename='img/Roblox.jpg') }}"
+                            class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="hidden duration-200 ease-linear" data-carousel-item>
+                        <img src="{{ url_for('static', filename='img/dfv.png') }}"
+                            class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="hidden duration-200 ease-linear" data-carousel-item>
+                        <img src="{{ url_for('static', filename='img/steamLogo.jpg') }}"
+                            class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+                    </div>
+                </div>
+                <!-- Slider indicators -->
+                <div class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3">
+                    <button type="button" class="w-3 h-3 rounded-full bg-white/50" aria-current="true"
+                        aria-label="Slide 1" data-carousel-slide-to="0">
+                    </button>
+                    <button type="button" class="w-3 h-3 rounded-full bg-white/50" aria-current="false"
+                        aria-label="Slide 2" data-carousel-slide-to="1">
+                    </button>
+                    <button type="button" class="w-3 h-3 rounded-full bg-white/50" aria-current="false"
+                        aria-label="Slide 3" data-carousel-slide-to="2">
+                    </button>
+                    <button type="button" class="w-3 h-3 rounded-full bg-white/50" aria-current="false"
+                        aria-label="Slide 4" data-carousel-slide-to="3">
+                    </button>
+                    <button type="button" class="w-3 h-3 rounded-full bg-white/50" aria-current="false"
+                        aria-label="Slide 5" data-carousel-slide-to="4">
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="gamesL">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path fill="#1e2939" fill-opacity="1"
+            d="M0,160L288,64L576,192L864,96L1152,224L1440,64L1440,320L1152,320L864,320L576,320L288,320L0,320Z"></path>
+    </svg>
+    <!-- 
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+        <path fill="#1e2939" fill-opacity="1"
+            d="M0,32L360,160L720,288L1080,96L1440,288L1440,320L1080,320L720,320L360,320L0,320Z"></path>
+    </svg> -->
+
+    <section class="bg-gray-800 w-full min-h-screen  flex items-center justify-center">
+        <div class="max-w-7xl w-full h-40 bg-slate-500">
+
+        </div>
+    </section>
+</section>
+
+
+
+
+
+
+
+{% endblock %}

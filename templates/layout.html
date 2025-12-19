@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./static/mian.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+    <!-- CDN flowbite -->
+    {% block head %}
+    {% endblock %}
+</head>
+
+<body class=" bg-gradient-to-tr from-white to-slate-50">
+    {% block body %}
+    {% endblock %}
+    <script src=" https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js">
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const navbar = document.getElementById("navbar");
+            const sections = document.querySelectorAll("gamesL");
+
+            // Scroll effect
+            window.addEventListener("scroll", () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add("backdrop-blur", "shadow");
+                } else {
+                    navbar.classList.remove(
+                        "bg-gray-900/70",
+                        "backdrop-blur",
+                        "shadow"
+                    );
+                }
+            });
+
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>
